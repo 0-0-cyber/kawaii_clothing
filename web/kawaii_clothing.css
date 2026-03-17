@@ -1,0 +1,131 @@
+/* 背景・基本フォント設定 */
+body {
+    background-color: #d1c3eb; /* スクショ背景色に近い */
+    font-family: 'Courier New', monospace;
+    color: #0000cc;
+    margin: 0;
+    text-align: center;
+}
+
+/* ヘッダー */
+header {
+    padding: 20px;
+}
+
+.header-box {
+    border: 2px solid #0000ff;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    box-shadow: 3px 3px 0px #0000ff;
+    font-size: 18px;
+}
+
+.logo {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.title {
+    font-size: 16px;
+}
+
+/* メインコンテンツ */
+main {
+    margin-top: 100px;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #0000ff;
+    width: 50%;
+    margin: 10px auto 30px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.small-text {
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+/* ボタン部分 */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+button {
+    background-color: #0000ff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0px #0000ff, 3px 3px 0px 1px #000000;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+/* ...existing code... */
+/* 共通スタイルは common.css 側へ移動済み */
+
+/* メインコンテンツ個別スタイル */
+main {
+    margin-top: 100px;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #0000ff;
+    width: 50%;
+    margin: 10px auto 30px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.small-text {
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+/* ボタン部分 */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+button {
+    background-color: #0000ff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0px #0000ff, 3px 3px 0px 1px #000000;
+}

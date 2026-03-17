@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>量産型着せ替え</title>
+    <link rel="stylesheet" href="kisekae.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="kawaii_clothing.html"><div class="logo">KAWAII_CLOTHING</div></a>
+            <div class="page-title">量産型着せ替え</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="canvas-area">
+            <div class="canvas-wrap">
+                <canvas id="kisekae-canvas" width="640" height="640"></canvas>
+            </div>
+            <div class="controls">
+                <div class="controls-row">
+                    <button id="undo-button">元に戻す</button>
+                    <button id="clear-button">全て消す</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="palette">
+            <h3>アイテム</h3>
+            <p class="hint">ギャラリーからアイテムを選んで着せ替えよう！</p>
+            
+            <div class="image-gallery">
+                <img src="path/to/ryosan_onepiece.png" alt="レースワンピース" data-item-type="onepiece">
+                <img src="path/to/ryosan_blouse.png" alt="フリルブラウス" data-item-type="tops">
+                <img src="path/to/ryosan_skirt.png" alt="ティアードスカート" data-item-type="skirt">
+                <img src="path/to/ryosan_shoes.png" alt="レースアップシューズ" data-item-type="shoes">
+                <img src="path/to/ryosan_ribbon.png" alt="リボンクリップ" data-item-type="accessory">
+                <img src="path/to/ryosan_bag.png" alt="ハート型バッグ" data-item-type="bag">
+            </div>
+        </div>
+    </div>
+    <script src="kisekae.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+/* 背景・基本フォント設定 */
+body {
+    background-color: #d1c3eb; /* スクショ背景色に近い */
+    font-family: 'Courier New', monospace;
+    color: #0000cc;
+    margin: 0;
+    text-align: center;
+}
+
+/* ヘッダー */
+header {
+    padding: 20px;
+}
+
+.header-box {
+    border: 2px solid #0000ff;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    box-shadow: 3px 3px 0px #0000ff;
+    font-size: 18px;
+}
+
+.logo {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.title {
+    font-size: 16px;
+}

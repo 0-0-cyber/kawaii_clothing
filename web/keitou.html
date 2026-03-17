@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<!-- ...existing code... -->
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>keitou</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="keitou.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="kawaii_clothing.html"><div class="logo">KAWAII_CLOTHING</div></a>
+            <div class="page-title">Shindan</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="shindan-box">
+            <h2>あなたに似合うのはどっち？</h2>
+            <p>いくつかの質問に答えて、似合う系統を見つけよう！</p>
+            <form id="shindan-form">
+                <div class="question">
+                    <p>Q1: 普段よく着る服の色は？</p>
+                    <label><input type="radio" name="q1" value="jirai"> 黒やピンク、モノトーン</label>
+                    <label><input type="radio" name="q1" value="ryosan"> 白やパステルカラー</label>
+                </div>
+                <div class="question">
+                    <p>Q2: 好きなファッションアイテムは？</p>
+                    <label><input type="radio" name="q2" value="jirai"> ハーネスやチェーン、厚底ブーツ</label>
+                    <label><input type="radio" name="q2" value="ryosan"> フリルやリボン、レースアップシューズ</label>
+                </div>
+                <button type="submit" class="game-button">診断する</button>
+            </form>
+        </div>
+    </main>
+    <script src="keitou.js"></script>
+</body>
+</html>

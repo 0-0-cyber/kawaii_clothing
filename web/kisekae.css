@@ -1,0 +1,105 @@
+:root{
+  --bg: #e4dbf8;
+  --accent: #1700d6;
+  --muted: #5b5b9a;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Courier New", monospace;
+  background:var(--bg);
+  color:var(--accent);
+}
+.site-header{
+  padding:18px;
+  border:3px solid var(--accent);
+  margin:18px;
+  box-shadow:6px 6px 0 var(--accent);
+}
+.header-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{letter-spacing:1px}
+.page-title{opacity:0.9}
+
+.container{
+  display:flex;
+  gap:28px;
+  padding:40px;
+  align-items:flex-start;
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.canvas-area{
+  flex:1;
+  min-width:640px;
+}
+
+.canvas-wrap{
+  background:#f3ecff;
+  padding:28px;
+  border:2px solid var(--accent);
+  width:640px;
+  box-shadow:4px 4px 0 var(--accent);
+}
+
+.controls{
+  margin-top:18px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.controls-row{display:flex;gap:10px;align-items:center}
+.controls button{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:8px 12px;
+  cursor:pointer;
+  box-shadow:3px 3px 0 var(--accent);
+  font-family:inherit;
+}
+.controls input[type="range"]{width:220px}
+
+.palette{
+  width:300px;
+  padding:18px;
+  border:2px solid var(--accent);
+  background:#efe9ff;
+  box-shadow:4px 4px 0 var(--accent);
+}
+
+.items-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.item-button{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:8px;border:1px dashed var(--muted);background:white;color:var(--accent);
+}
+.add-sample{margin:6px 6px 0 0;padding:6px 10px;border:none;background:var(--accent);color:#fff;cursor:pointer}
+.hint{font-size:12px;color:var(--muted);margin-top:12px}
+canvas{display:block;background:transparent;max-width:100%;}
+
+.item-panel {
+  width: 200px;
+  background: #f7f2ff;
+  border-left: 2px solid #ddd;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 90px);
+  gap: 10px;
+  margin-top: 16px;
+}
+.image-gallery img {
+  width: 90px;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.image-gallery img:hover {
+  transform: scale(1.05);
+}
